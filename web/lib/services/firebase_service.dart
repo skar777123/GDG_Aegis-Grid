@@ -38,7 +38,7 @@ class FirebaseService extends ChangeNotifier {
     notifyListeners();
   }
 
-  void _processPayload(DatabaseSnapshot snapshot) {
+  void _processPayload(DataSnapshot snapshot) {
     final data = snapshot.value as Map<dynamic, dynamic>?;
     if (data == null) return;
 
@@ -70,7 +70,7 @@ class FirebaseService extends ChangeNotifier {
     }
   }
 
-  void _updatePayload(DatabaseSnapshot snapshot) {
+  void _updatePayload(DataSnapshot snapshot) {
     final key = snapshot.key;
     if (key == null) return;
 

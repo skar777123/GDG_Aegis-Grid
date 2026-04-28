@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "769282225384",
+    "firebase_url": "https://aegis-grid-77d81-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "aegis-grid-77d81",
+    "storage_bucket": "aegis-grid-77d81.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:769282225384:android:61510717091434e675455d",
+        "android_client_info": {
+          "package_name": "aegisgrid.com"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDeKItWspHgC4UjClGnJDROvNMcld-81OY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
