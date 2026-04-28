@@ -1,0 +1,30 @@
+{
+  "rules": {
+    "distress_payloads": {
+      "$payloadId": {
+        ".read": true,
+        ".write": true,
+        ".indexOn": ["severityIndex", "priorityLevel", "timestamp"]
+      }
+    },
+    "triage_queue": {
+      ".read": true,
+      ".write": true,
+      ".indexOn": ["priorityLevel", "timestamp"]
+    },
+    "route_requests": {
+      "$requestId": {
+        ".read": true,
+        ".write": true
+      }
+    },
+    "active_routes": {
+      ".read": true,
+      ".write": true
+    },
+    "command_center": {
+      ".read": true,
+      ".write": false
+    }
+  }
+}
